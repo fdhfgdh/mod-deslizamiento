@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "tacticalslide",
+  "version": "${version}",
+  "name": "Tactical Slide",
+  "description": "Deslizamiento tactico con la tecla C.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.slide.SlideMod"],
+    "client": ["com.example.slide.client.SlideClient"]
+  },
+  "mixins": ["tacticalslide.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

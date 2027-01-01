@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "com.example.slide.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["PlayerMixin"],
+  "client": ["KeyboardInputMixin", "PlayerModelMixin", "PlayerRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
